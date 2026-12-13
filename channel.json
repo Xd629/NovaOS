@@ -1,0 +1,26 @@
+{
+ "versions": [
+  {
+   "version": "3.0.0",
+   "title": "NovaOS 3.0",
+   "date": "14.12.2026",
+   "notes": [
+    "Całkiem nowy wygląd: ikony, kursor, zaokrąglone okna, nowe tapety",
+    "Menu Start jak w Windows 11 i szybkie ustawienia (Win+A)",
+    "Nowy ekran logowania z zegarem i pogodą",
+    "Kreator pierwszych kroków, WhatsApp, naprawa internetu i dźwięku",
+    "Nova Update: aktualizacje bez reinstalacji i przywracanie wersji"
+   ],
+   "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-desktop_3.0.0_all.deb",
+   "sha256": "c32b43ea197e049a01ba3e61cfdc9cf4819cd2ef46444f47b26b70f419e01f6b",
+   "extra": [
+    {
+     "package": "novaos-icons",
+     "version": "3.0.0",
+     "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-icons_3.0.0_all.deb",
+     "sha256": "ed1bb2cdfdf33e3522c301038fea70d47bcafa9b5e6a6833659d8ee5b2db61f3"
+    }
+   ]
+  }
+ ]
+}
