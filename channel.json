@@ -1,6 +1,29 @@
 {
  "versions": [
   {
+   "version": "3.5.0",
+   "title": "NovaOS 3.5 „New era of apps”",
+   "date": "14.12.2026",
+   "notes": [
+    "Nova Aplikacje: Spotify, YouTube, Netflix, TikTok, Messenger, Claude jednym kliknięciem 🚀",
+    "Efekty sezonowe: śnieg w grudniu ❄️, dynie w październiku 🎃 (da się wyłączyć)",
+    "Animacje okien: magiczna lampa, płynne otwieranie i zamykanie ✨",
+    "Tryb lekki dla słabszych komputerów 🍃 i nowe kafelki w szybkich ustawieniach",
+    "Sterowniki NVIDIA jednym kliknięciem (Naprawa) 🟩",
+    "Menu wyboru NovaOS / Windows przy starcie z nowym motywem 🖥️"
+   ],
+   "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-desktop_3.5.0_all.deb",
+   "sha256": "e719ececa74246a670942e5e43e37ee50d5599ef78db70be269e8d2a768c26e2",
+   "extra": [
+    {
+     "package": "novaos-icons",
+     "version": "3.0.0",
+     "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-icons_3.0.0_all.deb",
+     "sha256": "ed1bb2cdfdf33e3522c301038fea70d47bcafa9b5e6a6833659d8ee5b2db61f3"
+    }
+   ]
+  },
+  {
    "version": "3.0.0",
    "title": "NovaOS 3.0",
    "date": "14.12.2026",
