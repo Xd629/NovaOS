@@ -19,3 +19,4 @@ Wszystko ma być ładne i działać też przez Nova Update (bez reinstalacji).
 - [ ] **Steam** – jednym kliknięciem, to samo ostrzeżenie o sterownikach NVIDIA / VirtualBoxie
 - [ ] **Monitory do 540 Hz** – automatycznie najwyższe odświeżanie monitora (144/240/360/540 Hz), wybór w ustawieniach
 - [ ] Dodatki do VMware (open-vm-tools): auto-rozdzielczość, schowek
+- [ ] Poprawki z testów 3.5: w trybie lekkim panel szybkich ustawień mniej przezroczysty (czytelność), minimalna szerokość okna Nova Aplikacje, polskie napisy w pokazie slajdów instalatora, polskie nazwy folderów (Pulpit, Dokumenty…), logo NovaOS zamiast Ubuntu przy uruchamianiu
