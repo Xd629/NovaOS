@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "version": "3.5.1",
+   "title": "NovaOS 3.5.1",
+   "date": "15.12.2026",
+   "notes": [
+    "Menu wyboru systemu pokazuje się tylko, gdy na komputerze jest też Windows (albo inny system)",
+    "Na VirtualBoxie i przy samym NovaOS komputer uruchamia się od razu, bez menu",
+    "Menu i tak można wywołać: przytrzymaj Shift albo Esc przy starcie"
+   ],
+   "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-desktop_3.5.1_all.deb",
+   "sha256": "5cb58bcc14197dcaa4b74bee6d78905488b39e04a4316db4aa3d48d71efcfc6e",
+   "extra": [
+    {
+     "package": "novaos-icons",
+     "version": "3.0.0",
+     "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-icons_3.0.0_all.deb",
+     "sha256": "ed1bb2cdfdf33e3522c301038fea70d47bcafa9b5e6a6833659d8ee5b2db61f3"
+    }
+   ]
+  },
+  {
    "version": "3.5.0",
    "title": "NovaOS 3.5 „New era of apps”",
    "date": "14.12.2026",
