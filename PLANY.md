@@ -14,9 +14,12 @@ Wszystko ma być ładne i działać też przez Nova Update (bez reinstalacji).
 - [x] Sterownik NVIDIA (użytkownik ma RTX 4080 Super) – automatycznie przy instalacji na prawdziwym kompie, nie w VirtualBoxie
 - [x] Przetestować pełną instalację na dysk obok Windowsa (Calamares)
 
-## Wersja 3.5.1 (zamówione)
+## Wersja 3.5.2 (zamówione – Roblox, Steam, 540 Hz)
 - [ ] **Roblox** (przez Sober) – przy pierwszym uruchomieniu ostrzeżenie: potrzebne sterowniki NVIDIA (przycisk „Zainstaluj sterowniki”) i że w VirtualBoxie nie zadziała
 - [ ] **Steam** – jednym kliknięciem, to samo ostrzeżenie o sterownikach NVIDIA / VirtualBoxie
 - [ ] **Monitory do 540 Hz** – automatycznie najwyższe odświeżanie monitora (144/240/360/540 Hz), wybór w ustawieniach
 - [ ] Dodatki do VMware (open-vm-tools): auto-rozdzielczość, schowek
 - [ ] Poprawki z testów 3.5: w trybie lekkim panel szybkich ustawień mniej przezroczysty (czytelność), minimalna szerokość okna Nova Aplikacje, polskie napisy w pokazie slajdów instalatora, polskie nazwy folderów (Pulpit, Dokumenty…), logo NovaOS zamiast Ubuntu przy uruchamianiu
+
+## Wersja 3.5.1 (zrobione)
+- [x] Menu wyboru systemu tylko gdy jest Windows/inny system (na VirtualBoxie start od razu)
