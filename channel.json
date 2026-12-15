@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "version": "3.5.2",
+   "title": "NovaOS 3.5.2 – Roblox, Steam i 540 Hz 🎮",
+   "date": "15.12.2026",
+   "notes": [
+    "Naprawione: przycisk ✕ w oknach NovaOS (Powitanie, Nova Aplikacje, Naprawa, Nova Update) znowu zamyka okno",
+    "Okna NovaOS nie lagują już na komputerach bez sterownika grafiki (lżejszy cień, logo w powitaniu nie zjada procesora)",
+    "Roblox (przez Sober) i Steam w Nova Aplikacje 🎮 – z ostrzeżeniem o sterownikach NVIDIA i maszynie wirtualnej",
+    "Monitory 144/240/360/540 Hz: NovaOS sam włącza najwyższe odświeżanie (zmienisz w Ustawienia → Ekran)",
+    "Maszyna wirtualna bez 3D: Tryb lekki włącza się sam, żeby wszystko działało płynnie",
+    "Polskie nazwy folderów: Pulpit, Dokumenty, Pobrane, Muzyka, Obrazy, Wideo",
+    "Logo NovaOS przy uruchamianiu zamiast Ubuntu, dodatki do VMware, czytelniejsze szybkie ustawienia w Trybie lekkim"
+   ],
+   "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-desktop_3.5.2_all.deb",
+   "sha256": "08ceef25ecf3eeb0a9494df95a66ce50dec1912fd0ce993b917ee56228cafa9c",
+   "extra": [
+    {
+     "package": "novaos-icons",
+     "version": "3.0.0",
+     "deb": "https://raw.githubusercontent.com/Xd629/NovaOS/updates/pool/novaos-icons_3.0.0_all.deb",
+     "sha256": "ed1bb2cdfdf33e3522c301038fea70d47bcafa9b5e6a6833659d8ee5b2db61f3"
+    }
+   ]
+  },
+  {
    "version": "3.5.1",
    "title": "NovaOS 3.5.1",
    "date": "15.12.2026",
